@@ -17,7 +17,6 @@ Repository 收錄前端網頁設計、CRUD 練習、Vue.js 互動應用，以及
 | CRUD 練習檔案 | 4 個 | C / R 與 Flask 練習 |
 | SQLite 資料庫 | 1 個 | `member.db` |
 
-> 上述數量以目前 Repository 中可辨識的檔案與程式碼為統計依據，不代表所有練習均已完成正式部署或自動化測試。
 
 ---
 
